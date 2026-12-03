@@ -1,39 +1,51 @@
-# NFT Preview Card Component
+# NFT preview card component
 
-This repository contains my solution to the **NFT preview card component** challenge on [Frontend Mentor](https://www.frontendmentor.io/challenges/nft-preview-card-component-SbdUL_w0U).  The goal of the challenge is to replicate a given design for an NFT card and practise writing clean, responsive HTML and CSS.
+My solution to the [NFT preview card component challenge](https://www.frontendmentor.io/challenges/nft-preview-card-component-SbdUL) on Frontend Mentor, built with HTML and CSS.
 
-![Preview of the NFT card](./preview.jpg)
+**Live site:** https://findmakram.github.io/nft-preview-card-comonent/
 
-## Features
+![Screenshot of the NFT preview card component solution](./screenshot.png)
 
-* **Pixel‑perfect layout** – Carefully matches the provided design with attention to spacing, colours and typography.
-* **Responsive and accessible** – The layout adapts to different screen sizes using Flexbox, and semantic HTML ensures screen readers can interpret the content.
-* **Interactive states** – Includes hover and focus states for the image and textual elements to improve the user experience.
+## The challenge
 
-## Tech Stack
+Users should be able to:
 
-* **HTML5** – Semantic markup for the component structure.
-* **CSS3** – Custom styles utilising Flexbox and the `:hover` pseudo‑class; no frameworks or libraries are used.
+- View the optimal layout depending on their device's screen size
+- See hover states for interactive elements
 
-## Getting Started
+## Built with
 
-You can run this project locally in a few steps.
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+
+## Running locally
+
+No build step is needed. Clone the repo and open `index.html` in a browser:
 
 ```bash
-# Clone this repository using your GitHub username
-git clone https://github.com/pharaohmak/nft-preview-card-comonent-main.git
-
-# Change into the project directory
-cd nft-preview-card-comonent-main
-
-# Open the `index.html` file in your browser
-# For example, using VS Code's Live Server extension or by simply double‑clicking the file.
+git clone https://github.com/findmakram/nft-preview-card-comonent.git
+cd nft-preview-card-comonent
+open index.html   # or double-click the file
 ```
 
-## Deployment
+## Project structure
 
-A live version of this component is hosted on GitHub Pages: [https://findmak.com/nft-preview-card-comonent-main](https://findmak.com/nft-preview-card-comonent-main).
+```
+README.md
+index.html
+preview.jpg
+screenshot.png
+style-guide.md
+styles.css
+design/        Frontend Mentor design references
+```
 
-## License
+## Author
 
-This project is released under the [MIT License](LICENSE).
+Makram Ibrahim: [findmak.com](https://www.findmak.com) · [GitHub](https://github.com/findmakram) · [LinkedIn](https://www.linkedin.com/in/mak-ibrahim/)
+
+## Acknowledgments
+
+Challenge and design by [Frontend Mentor](https://www.frontendmentor.io).
+
